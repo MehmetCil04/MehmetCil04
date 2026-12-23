@@ -10,8 +10,8 @@ Three repositories that work as one system. Two detectors learn what a healthy m
 
 ```
 motor current ─► esp32-edge-ai-predictive-maintenance ─┐
-                                                       ├─► MQTT ─► modbus-mqtt-gateway ─► Grafana
-machine sound ─► acoustic-anomaly-edge ────────────────┘
+machine sound ─► acoustic-anomaly-edge ────────────────┤
+              Grafana ◄─ modbus-mqtt-gateway ◄─ MQTT ◄─┘
 ```
 
 ![Grafana dashboard with live anomaly scores next to Modbus telemetry](https://raw.githubusercontent.com/MehmetCil04/modbus-mqtt-gateway/main/docs/grafana-edge-ai.png)
