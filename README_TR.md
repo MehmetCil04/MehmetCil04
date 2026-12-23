@@ -12,7 +12,7 @@
   <a href="https://wokwi.com/projects/466439603334596609"><img src="https://img.shields.io/badge/Canl%C4%B1_demo-1f9e82?style=for-the-badge" alt="Tarayıcıda canlı demo"></a>
 </p>
 
-Küçük yapay zeka modellerini mikrodenetleyicilere sığdırıyor, etrafındaki sistemi sensörden panoya kadar kuruyorum. Bir yandan da kendi cevabını kontrol etmek zorunda olan yapay zeka ajanları geliştiriyorum. **Sakarya Uygulamalı Bilimler Üniversitesi**'nden Ocak 2027'de mezun oluyorum.
+Küçük yapay zeka modellerini mikrodenetleyicilere sığdırıyor, etrafındaki sistemi sensörden panoya kadar kuruyorum. Bir yandan da kendi cevabını kontrol etmek zorunda olan yapay zeka ajanları geliştiriyorum. Şu an **İLGE AI**'de yapay zeka stajyeriyim. **Sakarya Uygulamalı Bilimler Üniversitesi**'nden Ocak 2027'de mezun oluyorum.
 
 <p><picture><source media="(max-width: 767px)" srcset="assets/tr/impact-mobile.svg"><img src="assets/tr/impact.svg" width="100%" alt="ESP32 üzerinde 5,9 KB sinir ağı, tek komutla bütün sistem, soru başına token 49 binden 7,4 bine, simülatörde 80 test"></picture></p>
 

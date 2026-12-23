@@ -12,7 +12,7 @@
   <a href="https://wokwi.com/projects/466439603334596609"><img src="https://img.shields.io/badge/Live_demo-1f9e82?style=for-the-badge" alt="Live demo in the browser"></a>
 </p>
 
-I put small AI models on microcontrollers and build the system around them, from the sensor to the dashboard. I also build AI agents that have to check their own answers. I study at **Sakarya University of Applied Sciences** and graduate in January 2027.
+I put small AI models on microcontrollers and build the system around them, from the sensor to the dashboard. I also build AI agents that have to check their own answers. I'm currently an AI intern at **İLGE AI**. I study at **Sakarya University of Applied Sciences** and graduate in January 2027.
 
 <p><picture><source media="(max-width: 767px)" srcset="assets/en/impact-mobile.svg"><img src="assets/en/impact.svg" width="100%" alt="5.9 KB neural network on an ESP32, one command starts the whole stack, tokens per question cut from 49k to 7.4k, 80 simulator tests"></picture></p>
 
